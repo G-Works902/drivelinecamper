@@ -45,7 +45,7 @@
 <header>
   <div class="inner">
     <h1>Driveline Camper &mdash; プライバシーポリシー / Privacy Policy</h1>
-    <div class="sub">最終更新 / Last updated: 2026-09-28</div>
+    <div class="sub">最終更新 / Last updated: 2026-12-04</div>
   </div>
 </header>
 
@@ -80,6 +80,9 @@ Driveline Camper（以下「本アプリ」）は、G-Works が提供する Wind
 <ul>
   <li><strong>設定</strong>（表示言語、表示単位、最近使ったファイルの場所）。
       <code>%APPDATA%\DrivelineCamper\settings.json</code> に保存します。</li>
+  <li><strong>自動保存</strong>（保存していない変更があるとき、異常終了に備えて約 1 分ごとに書く計画の控え）。
+      <code>%APPDATA%\DrivelineCamper\recovery\</code> に保存し、保存したとき・変更を捨てたとき・正常に終了したときに消します。
+      異常終了のあとに残っていれば、次の起動で復元するかを聞きます。</li>
   <li><strong>利用者が保存を指示したファイル</strong>
       （プロジェクトファイル <code>.dlcamper</code>、間取り図の PNG、品目一覧・シナリオ比較の CSV、架装計画書の HTML）。
       保存先は利用者が選びます。</li>
@@ -102,6 +105,17 @@ Driveline Camper（以下「本アプリ」）は、G-Works が提供する Wind
 ヘルプはアプリに同梱したファイルをブラウザーで開くもので、通信は行いません。
 </p>
 <p>
+「…」メニューの「G-Works のサイト（シリーズのアプリの一覧）」を選ぶと、既定のブラウザーが
+<code>https://gworks-site.g-works-902.workers.dev/</code>（G-Works の製品紹介サイト）を開きます。
+「Driveline シリーズのアプリ」から姉妹アプリを選ぶと、Microsoft Store アプリがそのアプリのページを開きます
+（開けないときはブラウザーで <code>https://apps.microsoft.com/</code> のページを開きます）。
+どちらも利用者が選んだときだけ開き、起動時などに勧めることはありません。
+Store のページの URL には、本アプリから開いたことを示す目印 <code>cid=drivelinecamperapp</code> が付きます
+（Microsoft の集計で、どこから来た閲覧かを区別するためのもので、利用者や端末を特定する情報は含みません）。
+本アプリから入力した計画・端末の情報を送ることはありません。開いた先での扱いは、
+それぞれのサイト（Microsoft Store は <a href="https://privacy.microsoft.com/privacystatement">Microsoft のプライバシーに関する声明</a>）に従います。
+</p>
+<p>
 本アプリは有償で、30 日間の試用版があります。購入と試用期間の管理は Microsoft Store が行い、
 本アプリ自体はライセンスの確認のための通信を行いません。Microsoft Store による情報の取り扱いは
 Microsoft のプライバシーに関する声明にしたがいます。
@@ -113,7 +127,7 @@ Microsoft のプライバシーに関する声明にしたがいます。
 <h3>6. データの保存期間と削除</h3>
 <p>
 設定は利用者が削除するまで端末に残ります。
-<code>%APPDATA%\DrivelineCamper\</code> フォルダーを削除すれば、設定と最近使ったファイルの一覧が消えます。
+<code>%APPDATA%\DrivelineCamper\</code> フォルダーを削除すれば、設定・最近使ったファイルの一覧・自動保存が消えます。
 利用者が保存したプロジェクトファイル・PNG・CSV・HTML は、試用期間が終わっても、アプリをアンインストールしても残ります。
 </p>
 
@@ -170,6 +184,10 @@ an external server.
 <ul>
   <li><strong>Settings</strong> (interface language, display units and the locations of recently used files),
       at <code>%APPDATA%\DrivelineCamper\settings.json</code>.</li>
+  <li><strong>Automatic backup</strong> (a copy of an unsaved plan, written about once a minute so it can be
+      recovered after a crash), in <code>%APPDATA%\DrivelineCamper\recovery\</code>. It is deleted when you save,
+      discard the changes or close the App normally. If one is left after a crash, the App asks at the next start
+      whether to restore it.</li>
   <li><strong>Files you ask it to save</strong> (project files <code>.dlcamper</code>, floor plan PNG images,
       item list and scenario comparison CSV files, and build plan HTML files). You choose where they go.</li>
 </ul>
@@ -194,6 +212,17 @@ The help is a set of files installed with the App and opened in your browser wit
 network access.
 </p>
 <p>
+Choosing "G-Works website (all our apps)" from the "…" menu opens
+<code>https://gworks-site.g-works-902.workers.dev/</code> (the G-Works product site) in your default browser.
+Choosing a sister app under "Driveline series apps" opens its page in the Microsoft Store app
+(or on <code>https://apps.microsoft.com/</code> in your browser if the Store app cannot be opened).
+They open only when you choose them; the App never promotes them at startup or otherwise.
+The Store links carry the marker <code>cid=drivelinecamperapp</code>, which tells Microsoft's statistics that the
+visit came from the App; it contains nothing that identifies you or your device.
+The App never sends your plans or device information. The site you open handles your visit under
+its own policy (for the Microsoft Store, the <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>).
+</p>
+<p>
 The App is paid, with a 30-day trial. Purchases and the trial period are handled by the
 Microsoft Store; the App itself makes no network calls to check a licence. Information handled
 by the Microsoft Store is subject to the Microsoft Privacy Statement.
@@ -205,7 +234,7 @@ by the Microsoft Store is subject to the Microsoft Privacy Statement.
 <h3>6. Data retention and deletion</h3>
 <p>
 Settings remain on your device until you delete them. Removing the
-<code>%APPDATA%\DrivelineCamper\</code> folder deletes the settings and the recent files list.
+<code>%APPDATA%\DrivelineCamper\</code> folder deletes the settings, the recent files list and any automatic backup.
 Project, PNG, CSV and HTML files you saved remain after the trial ends and after the App is
 uninstalled.
 </p>
